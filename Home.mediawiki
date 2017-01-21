@@ -16,3 +16,7 @@ Set up python3 in the py3env virtual environment for running hocuspocus:
 Install the hocuspocus web software into the virtual environment:
  cd /opt/HocusPocusWeb
  sudo -u hocuspocus py3env/bin/python setup.py install
+
+
+To run the web interface run:
+ /opt/HocusPocusWeb/py3env/bin/gunicorn -w 1 --paster /opt/HocusPocusWeb/production.ini
