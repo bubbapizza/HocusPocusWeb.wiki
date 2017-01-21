@@ -17,6 +17,8 @@ Install the hocuspocus web software into the virtual environment:
  cd /opt/HocusPocusWeb
  sudo -u hocuspocus py3env/bin/python setup.py install
 
+Initialize the SQL schema by running:
+ /opt/HocusPocusWeb/py3env/bin/initialize_HocusPocusweb_db /opt/HocusPocusWeb/production.ini 
 
 To run the web interface run:
  /opt/HocusPocusWeb/py3env/bin/gunicorn -w 1 --paster /opt/HocusPocusWeb/production.ini
