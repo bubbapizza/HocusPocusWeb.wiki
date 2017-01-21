@@ -20,5 +20,8 @@ Install the hocuspocus web software into the virtual environment:
 Initialize the SQL schema by running:
  /opt/HocusPocusWeb/py3env/bin/initialize_HocusPocusweb_db /opt/HocusPocusWeb/production.ini 
 
+Add some users to the SQL database:
+ /opt/HocusPocusWeb/py3env/bin/python /opt/HocusPocusWeb/hocuspocusweb/scripts/add_user.py /opt/HocusPocusWeb/production.ini 
+
 To run the web interface run:
  /opt/HocusPocusWeb/py3env/bin/gunicorn -w 1 --paster /opt/HocusPocusWeb/production.ini
