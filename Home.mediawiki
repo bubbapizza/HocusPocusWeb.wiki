@@ -23,6 +23,7 @@ Initialize the SQL schema by running:
 Add some users to the SQL database:
  /opt/HocusPocusWeb/py3env/bin/python /opt/HocusPocusWeb/hocuspocusweb/scripts/add_user.py /opt/HocusPocusWeb/production.ini 
 
+
 Create a systemd service for the web interface:
  sudo cp /opt/HocusPocusWeb/config_files/systemd/hocuspocusweb.service /etc/systemd/system
  sudo systemctl daemon-reload
