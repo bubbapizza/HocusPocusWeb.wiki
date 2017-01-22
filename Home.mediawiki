@@ -2,8 +2,7 @@
 Create a systemd service for the web interface:
 
  cd /opt/HocusPocusWeb/config_files/systemd
- sudo cp hocuspocusweb.service /etc/systemd/system
- sudo systemctl daemon-reload
+
  
 
 
