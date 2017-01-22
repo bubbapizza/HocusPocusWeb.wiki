@@ -2,8 +2,8 @@
 Create a systemd service for the web interface:
 
  cd /opt/HocusPocusWeb/config_files/systemd
- cp hocuspocus.service /etc/systemd/system
- blah blah
+ sudo cp hocuspocus.service /etc/systemd/system
+ sudo systemctl daemon-reload
 
 These install instructions assume you have already installed the Hocuspocus service.  If you haven't done that yet, go read this: https://github.com/bubbapizza/HocusPocus/wiki
 
