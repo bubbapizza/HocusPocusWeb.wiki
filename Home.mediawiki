@@ -25,6 +25,8 @@ Add some users to the SQL database:
 
 Create a systemd service for the web interface:
  sudo cp /opt/HocusPocusWeb/config_files/systemd/hocuspocusweb.service /etc/systemd/system
+
+
  sudo systemctl daemon-reload
  
  
