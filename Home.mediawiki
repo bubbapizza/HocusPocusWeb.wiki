@@ -1,4 +1,12 @@
 == Installation ==
+Create a systemd service for the web interface:
+
+ cd /opt/HocusPocusWeb/config_files/systemd
+ sudo cp hocuspocusweb.service /etc/systemd/system
+ sudo systemctl daemon-reload
+ 
+
+
 These install instructions assume you have already installed the Hocuspocus service.  If you haven't done that yet, go read this: https://github.com/bubbapizza/HocusPocus/wiki
 
 Assuming we are using the 'hocuspocus' user to run the service, download software, configure permissions for hocuspocus user:
@@ -23,14 +31,6 @@ Initialize the SQL schema by running:
 Add some users to the SQL database:
  /opt/HocusPocusWeb/py3env/bin/python /opt/HocusPocusWeb/hocuspocusweb/scripts/add_user.py /opt/HocusPocusWeb/production.ini 
 
-
-Create a systemd service for the web interface:
-
- cd /opt/HocusPocusWeb/config_files/systemd
- sudo cp hocuspocusweb.service /etc/systemd/system
- sudo systemctl daemon-reload
- 
- 
 Now we can start the web interface service:
  sudo systemctl start hocuspocusweb
 
